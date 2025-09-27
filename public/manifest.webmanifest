@@ -1,0 +1,10 @@
+{
+  "name": "Blinky",
+  "short_name": "Blinky",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0ea5e9",
+  "icons": []
+}
+
